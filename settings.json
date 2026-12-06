@@ -1,12 +1,12 @@
 {
-  "name": "CummingBot",
+  "name": "AFKBOT",
   "bot-account": {
     "username": "imgonnacream",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "7smpp.aternos.me:17416",
+    "ip": "7smpp.aternos.me",
     "port": 19132,
     "version": "",
     "try-creative": false
