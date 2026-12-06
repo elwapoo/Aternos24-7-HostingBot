@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "CummingBot",
   "bot-account": {
     "username": "imgonnacream",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "7smpp.aternos.me:17416",
+    "port": 19132,
     "version": "",
     "try-creative": false
   },
